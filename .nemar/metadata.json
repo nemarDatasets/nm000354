@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Arithmetic calculations measured by intracranial EEG in the human brain",
-  "description": "Stereo-EEG recordings from 20 pharmacoresistant epilepsy patients undergoing presurgical evaluation while they solved sequential three-operand arithmetic equations. The deposited data are preprocessed, bipolar-referenced epochs (-2 to +7 s around the first operand, 512 Hz) covering 1518 bipolar channels and 1925 trials, with MNI coordinates of the contacts. The dataset supports analyses of the temporal order of activations and interactions in brain networks during numerical cognition.",
-  "methods_description": "SEEG was recorded with DIXI Medical electrodes and Natus Quantum amplifiers at 2048 Hz. Preprocessing consisted of low-pass filtering, downsampling to 512 Hz, bipolar referencing, 0.1 Hz high-pass filtering, notch filtering at 50 Hz and its harmonics, and epoching. Participants solved easy and difficult arithmetic equations presented with PsychToolBox, with stimulus onsets synchronized to the iEEG by parallel-port triggers. They answered on a gamepad.",
+  "description": "Stereo-EEG recordings from 20 epilepsy surgery candidates performing a sequential three-operand arithmetic task (easy and difficult equations in several stimulus formats). The data are preprocessed, bipolar-referenced epochs (512 Hz, -2 to +7 s around the first operand) from 1518 channels, deposited as a BIDS derivative. The dataset supports analysis of the temporal order of activations and interactions in brain networks during arithmetic calculation.",
+  "methods_description": "SEEG was recorded with DIXI Medical electrodes at 2048 Hz on Natus Quantum amplifiers. Signals were low-pass filtered, downsampled to 512 Hz, bipolar referenced, high-pass filtered at 0.1 Hz, notch filtered at 50 Hz and harmonics, and epoched around the first operand. Stimuli were presented with PsychToolBox 3.0 and synchronized to the recording via a parallel-port trigger. Participants answered on a gamepad.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -88,6 +88,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -97,5 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ebab541195176b701e68d54c722054948d744bd6175f79c45a6b55fa4cb646af"
+  "source_hash": "202dd499dcba386ca9203292b90e08765d0fe8b9e479a2d31415cb9ca90d0157"
 }
